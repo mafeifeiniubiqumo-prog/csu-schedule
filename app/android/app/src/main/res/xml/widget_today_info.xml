@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2x2 今日课表：自适应不同手机 / 平板的桌面网格。
+     targetCellWidth/Height 在 Android 12+ 精确占 2x2 格；minWidth/Height 兼容低版本。
+     resizeMode 允许桌面拖动调整大小，WidgetViews 按分配到的实际尺寸动态缩放字号与边距。 -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:initialLayout="@layout/widget_small"
+    android:minWidth="110dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="1800000"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen" />

@@ -1,0 +1,7 @@
+playwright
+lxml
+fastapi
+uvicorn[standard]
+pydantic
+pywebpush
+cryptography

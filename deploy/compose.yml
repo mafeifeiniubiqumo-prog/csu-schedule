@@ -1,0 +1,19 @@
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: zonenan-csu-backend:latest
+    container_name: zonenan-csu-backend
+    env_file:
+      - .env
+    ports:
+      - "${ZONENAN_PORT:-8000}:8000"
+    volumes:
+      - ../data:/data
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 参考图：浅色蓝白玻璃卡片 -->
+    <color name="widget_bg_start">#FFFDFEFF</color>
+    <color name="widget_bg_mid">#FFEAF2FF</color>
+    <color name="widget_bg_end">#FFD8E7FB</color>
+    <color name="widget_stroke">#1AFFFFFF</color>
+
+    <color name="widget_text_primary">#FF101A2E</color>
+    <color name="widget_text_secondary">#FF5A6B88</color>
+    <color name="widget_accent">#FF1A73FF</color>
+    <color name="widget_icon">#FF6B7C99</color>
+    <color name="widget_divider">#264A7A6B</color>
+
+    <color name="widget_bg">@color/widget_bg_start</color>
+    <color name="widget_chip_bg">#26FFFFFF</color>
+    <color name="widget_today_bg">@color/widget_accent</color>
+    <color name="widget_today_text">#FFFFFFFF</color>
+    <color name="widget_skeleton">#264A7A6B</color>
+    <color name="widget_fog">#B3FFFFFF</color>
+</resources>

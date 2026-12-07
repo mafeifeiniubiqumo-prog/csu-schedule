@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+data/*
+!data/.gitkeep
+deploy/.env
+tests/_out/
+docs/screenshots/
+release/
+.pack-secrets
+app/node_modules/
+app/dist/
+app/.vite/
+app/dev-dist/
+*.pem
+*.db
+*.log
+
+# Android
+app/android/.gradle/
+app/android/app/build/
+app/android/local.properties
+app/android/.idea/
+app/android/app/src/main/assets/public/
+app/android/app/src/main/assets/capacitor.config.json
+*.keystore
+*.jks
+app/android/key.properties
+
+# 工具产生的预览文件
+.workbuddy/
+__pycache__/

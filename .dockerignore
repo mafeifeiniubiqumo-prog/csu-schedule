@@ -1,0 +1,17 @@
+# 构建镜像时不要把个人数据带进去
+data/
+release/
+tests/
+docs/screenshots/
+**/__pycache__/
+**/*.pyc
+app/node_modules/
+app/dist/
+app/dev-dist/
+deploy/.env
+*.pem
+*.db
+*.log
+tests/_out/
+.git/
+.vscode/
